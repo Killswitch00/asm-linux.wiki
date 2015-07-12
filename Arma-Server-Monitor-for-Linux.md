@@ -1,5 +1,3 @@
-# Arma Server Monitor for Linux
-
 ArmA Server Monitor (ASM) was created by Fred41 to monitor Windows game servers running ArmA 2 or ArmA 3 made by Bohemia Interactive.
 
 Fred41's ASM can be found on GitHub: [ASM](https://github.com/fred41/ASM/)
